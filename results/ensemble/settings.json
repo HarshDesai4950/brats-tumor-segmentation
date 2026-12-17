@@ -1,0 +1,7 @@
+{
+ "share_3d": 0.4,
+ "threshold": 0.5,
+ "flip_3d": false,
+ "flip_2d": true,
+ "note": "one mix for all regions; per-region tuning did not hold up in the cross-check"
+}
