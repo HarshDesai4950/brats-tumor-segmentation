@@ -1,0 +1,16 @@
+# dataset (download it from Kaggle, see README)
+data/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.matplotlib/
+
+# training outputs: model weights and run folders are too big for git
+*.pt
+*.tmp
+*.npz
+outputs/
+outputs_*/
+pid.txt
