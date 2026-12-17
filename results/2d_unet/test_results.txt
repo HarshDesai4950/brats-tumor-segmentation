@@ -1,0 +1,4 @@
+model from epoch 10, 55 test patients
+whole tumor      mean Dice 0.880  median 0.917  worst 0.430
+tumor core       mean Dice 0.839  median 0.914  worst 0.426
+enhancing tumor  mean Dice 0.704  median 0.867  worst 0.000
